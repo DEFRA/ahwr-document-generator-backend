@@ -81,5 +81,8 @@
     "*.{json,md}": [
       "prettier --write"
     ]
+  },
+  "overrides": {
+    "joi": "18.3.2"
   }
 }
